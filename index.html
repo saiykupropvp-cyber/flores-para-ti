@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌸 Un pequeño detalle para ti 🌸</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, serif;
+    background:linear-gradient(135deg,#ffe4ec,#fff8e7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    max-width:700px;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+h1{
+    color:#d63384;
+    margin-bottom:20px;
+}
+
+.flores{
+    font-size:60px;
+    margin:20px 0;
+    animation:flotar 3s ease-in-out infinite;
+}
+
+@keyframes flotar{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+}
+
+p{
+    font-size:20px;
+    line-height:1.8;
+    color:#555;
+    margin-top:15px;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:#ff4d88;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#ff2f72;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🌸 Un pequeño detalle para ti 🌸</h1>
+
+<div class="flores">
+💐🌹🌷🌸🌺🌻🪻
+</div>
+
+<p>
+Este pequeño ramo de distintas flores es para ti. 💐
+</p>
+
+<p>
+Sé que por ahora no puedo darte unas flores reales; ando trabajando para poder hacerlo. Pero te prometo que, cuando llegue el día de encontrarnos, te regalaré un hermoso ramo en persona.
+</p>
+
+<p>
+Recuerda que para mí eres una persona muy importante. Me importas muchísimo. Estaré a tu lado siempre que pueda y esperaré con mucha ilusión cada minuto, hasta que llegue por fin el momento de conocernos en persona.
+</p>
+
+<p>
+Espero que este pequeño detalle logre sacarte una sonrisa. 🌸❤️
+</p>
+
+<button onclick="mostrarMensaje()">🌷 Ábreme 🌷</button>
+
+</div>
+
+<script>
+function mostrarMensaje(){
+    alert("Gracias por llegar a mi vida. ❤️\n\nEspero que muy pronto pueda entregarte estas flores en persona y darte un abrazo. Mientras tanto, recibe este pequeño detalle con todo mi cariño. 💐🌸");
+}
+</script>
+
+</body>
+</html>
